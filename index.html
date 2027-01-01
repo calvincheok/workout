@@ -330,8 +330,75 @@ const EX = {
     how:['Lie on your back, arms straight up, knees bent over the hips.','Press the lower back flat into the floor.','Extend one arm overhead and the opposite leg straight out.','Return slowly and switch sides.'],
     tips:['The lower back must not lift, that is the whole exercise.','Exhale as you extend.','Go slow, this is a control drill.'],
     miss:['Lower back arching off the floor.','Rushing the reps.','Holding the breath.'],
-    mus:['Deep core','Abs','Hip flexors','Shoulders'] }
+    mus:['Deep core','Abs','Hip flexors','Shoulders'] },
+
+  /* ---- bodyweight mode: new ids, so their history never mixes with the dumbbell lifts ---- */
+  incline:{ name:'Incline Push-up', sets:3, lo:8, hi:15, rest:45, side:false, kit:'Wall or sturdy table',
+    prog:'Use a lower surface: wall, then table, then the floor.',
+    how:['Place your hands on a wall or a table that cannot slide.','Step back until your body is one straight line.','Lower your chest toward your hands.','Push back until your arms are straight.'],
+    tips:['The lower the surface, the harder it gets.','Elbows go back at roughly 45°, not straight out.','Squeeze glutes and brace the stomach the whole set.'],
+    miss:['Using a table that moves.','Hips sagging or piking up.','Half reps with no chest depth.'],
+    mus:['Chest','Front shoulder','Triceps','Core'] },
+
+  towelrow:{ name:'Seated Towel Row', sets:3, lo:8, hi:12, rest:45, side:false, kit:'Long towel + floor', prio:1,
+    prog:'Push harder with your feet, then hold each pull for 5 seconds.',
+    how:['Sit tall with your knees slightly bent and loop a towel around your feet.','Hold both ends and push your feet away to make tension.','Pull your elbows back toward your hips against that tension for 3 seconds.','Return slowly while keeping the towel tight.'],
+    tips:['Your legs are the resistance, so you decide how hard it is.','Squeeze your shoulder blades together at the back.','Keep breathing through every pull.'],
+    miss:['Rounding the back.','Letting the towel go slack.','Shrugging the shoulders.'],
+    mus:['Latissimus dorsi','Upper back','Rear shoulder','Biceps'] },
+
+  ytw:{ name:'Prone Y-T-W Raise', sets:3, lo:5, hi:10, rest:40, side:false, kit:'Floor', prio:1,
+    prog:'Hold each letter for 3 seconds before adding reps.',
+    how:['Lie face down with your forehead on a folded towel.','Lift your arms into a Y, then lower.','Lift them into a T, then lower.','Lift them into a W. All three letters count as one rep.'],
+    tips:['Thumbs point to the ceiling.','Move from the shoulder blades, not the hands.','A small lift is enough.'],
+    miss:['Lifting the chest high off the floor.','Shrugging the shoulders.','Rushing the reps.'],
+    mus:['Upper back','Rear shoulder'] },
+
+  walltap:{ name:'Wall Shoulder Tap', sets:3, lo:8, hi:12, rest:40, side:true, kit:'Wall',
+    prog:'Step your feet further from the wall, then tap more slowly.',
+    how:['Put both hands on a wall at shoulder height and lean in.','Walk your feet back until your body is one straight line.','Lift one hand and tap the opposite shoulder.','Put it back with control and switch sides.'],
+    tips:['Keep your hips still.','Push the wall away with the supporting arm.','Feet wider makes it easier.'],
+    miss:['Twisting the hips.','Rushing the reps.','Letting the shoulders sink.'],
+    mus:['Front shoulder','Core','Triceps'] },
+
+  bridge:{ name:'Glute Bridge', sets:3, lo:10, hi:20, rest:40, side:false, kit:'Floor',
+    prog:'Add a 2 second squeeze at the top, then try one leg at a time.',
+    how:['Lie on your back, knees bent, heels close to your glutes.','Drive your heels down and lift the hips until the body is a straight line.','Squeeze the glutes hard at the top for a full second.','Lower until the glutes lightly touch the floor.'],
+    tips:['Ribs down, do not arch the lower back to get higher.','Keep your knees in line with your toes.'],
+    miss:['Pushing through the toes.','Hyperextending the lower back at the top.','Rushing the reps.'],
+    mus:['Glutes','Hamstrings','Core'] },
+
+  splitsq:{ name:'Split Squat', sets:3, lo:6, hi:12, rest:45, side:true, kit:'Floor',
+    prog:'Lower for 3 seconds and pause at the bottom.',
+    how:['Stand with one foot a long step in front of the other.','Lower straight down until the back knee is close to the floor.','Drive through the front foot to stand.','Finish all reps, then switch legs.'],
+    tips:['Most of your weight stays on the front leg.','Balance shaky? Fingertips on a wall.','Go only as low as you can control.'],
+    miss:['Knees collapsing inward.','Front heel lifting.','Dropping the back knee onto the floor.'],
+    mus:['Quadriceps','Glutes','Core'] },
+
+  pronefly:{ name:'Prone Reverse Fly', sets:3, lo:8, hi:15, rest:40, side:false, kit:'Floor', prio:1,
+    prog:'Hold the top for 3 seconds before adding reps.',
+    how:['Lie face down with your forehead on a folded towel.','Stretch your arms out to the sides, thumbs up.','Lift both arms by squeezing your shoulder blades together.','Lower slowly.'],
+    tips:['A small lift is enough.','Keep your neck long and your forehead down.'],
+    miss:['Lifting the chest high off the floor.','Shrugging the shoulders.','Rushing the reps.'],
+    mus:['Rear shoulder','Upper back'] },
+
+  birddog:{ name:'Bird Dog', sets:3, lo:6, hi:10, rest:30, side:true, kit:'Floor',
+    prog:'Hold each reach for 5 seconds.',
+    how:['Start on your hands and knees.','Reach one arm forward and the opposite leg back.','Hold for 2 seconds without letting the hips tilt.','Return slowly and switch sides.'],
+    tips:['Keep your hips still.','Reach long, not high.'],
+    miss:['Arching the lower back.','Twisting the hips.','Rushing the reps.'],
+    mus:['Deep core','Glutes','Lower back'] },
+
+  calf:{ name:'Standing Calf Raise', sets:3, lo:12, hi:20, rest:30, side:false, kit:'Floor + wall for balance',
+    prog:'Pause 2 seconds at the top, then try one leg at a time.',
+    how:['Stand tall with your fingertips on a wall.','Rise onto the balls of your feet as high as you can.','Pause for 1 second at the top.','Lower slowly until your heels touch.'],
+    tips:['Keep your ankles straight, do not roll outward.','Take 2 seconds down, 1 second up.'],
+    miss:['Bouncing at the bottom.','Leaning on the wall.'],
+    mus:['Calves'] }
 };
+/* shared moves need different advice and shorter rests when there is no dumbbell */
+EX.squat.progBW='When 3 × 20 feels easy, lower for 3 seconds and pause at the bottom.';
+EX.squat.restBW=45; EX.pushup.restBW=45;
 
 const WARMUP = [
   'March in place — 60 sec','Arm circles — 30 sec','Bodyweight squats — 10 reps',
@@ -346,6 +413,28 @@ const WORKOUTS = {
 /* Workout B gives the row an extra set. Back is the priority. */
 const SET_OVERRIDE = { 'B:row':4 };
 
+/* ---- bodyweight mode: same A/B/C slots, no equipment, little floor space ---- */
+const WORKOUTS_BW = {
+  A:{ code:'A', title:'Workout A', cls:'c-a', exs:['squat','incline','towelrow','ytw','walltap','bridge'] },
+  B:{ code:'B', title:'Workout B', cls:'c-b', exs:['splitsq','pushup','towelrow','pronefly','birddog','calf'] },
+  C:{ code:'C', title:'Core + Cardio', cls:'c-core', exs:['plank','revcrunch','deadbug'] }
+};
+const WARMUP_BW = ['March in place — 60 sec','Arm circles — 30 sec','Shoulder mobility — 30 sec','Glute bridges — 10 reps'];
+function isBW(){ return !!S && S.training==='bodyweight'; }
+function bwEasy(){ return weekNumber(today())<=2; }          // 2 sets in weeks 1-2, then 3
+function workout(code){
+  if(!isBW()) return WORKOUTS[code];
+  const dur = code==='C' ? '25–30 min' : (bwEasy() ? '15–20 min' : '25–30 min');
+  return Object.assign({dur}, WORKOUTS_BW[code]);
+}
+function warmup(){ return isBW()? WARMUP_BW : WARMUP; }
+function libraryIds(){
+  const src=isBW()? WORKOUTS_BW : WORKOUTS;
+  return [...new Set(['A','B','C'].flatMap(c=>src[c].exs))];
+}
+function baseSets(exId){ return isBW() ? (bwEasy()?2:3) : EX[exId].sets; }
+function progText(e){ return isBW()&&e.progBW ? e.progBW : e.prog; }
+
 const PHASES = [
   {w:[1,2], name:'Phase 1 — Learn the movements', goal:'Easy to moderate. Never to failure. Form is the only score this fortnight.'},
   {w:[3,4], name:'Phase 2 — Build consistency', goal:'Use the prescribed sets and reps, and record every set honestly.'},
@@ -354,22 +443,65 @@ const PHASES = [
 ];
 
 /* Monday/Friday carry the primary lift, Wednesday the other. Odd weeks start with A. */
-function dayPlan(week, dow){ // dow: 0=Sun..6=Sat
-  const primary = (week % 2 === 1) ? 'A' : 'B';
-  const secondary = primary === 'A' ? 'B' : 'A';
-  switch(dow){
-    case 1: return {type:primary};
-    case 2: return {type:'RECOVERY'};
-    case 3: return {type:secondary};
-    case 4: return {type:'REST'};
-    case 5: return {type:primary};
-    case 6: return {type:'C'};
-    default: return {type:'REST'};
-  }
+const SLOTS=['S1','S2','C','W','R'];
+function slotType(slot, week){
+  const primary=(week%2===1)?'A':'B', secondary=primary==='A'?'B':'A';
+  if(slot==='S1') return primary;
+  if(slot==='S2') return secondary;
+  if(slot==='C') return 'C';
+  if(slot==='W') return 'RECOVERY';
+  return 'REST';
 }
+function dayPlan(week, dow){ // dow: 0=Sun..6=Sat
+  const sched=(S&&S.schedule)||['R','S1','W','S2','R','S1','C'];
+  return { type: slotType(sched[dow], week) };
+}
+
+/* ---- flexible mode: order does not matter, only the weekly quota ---- */
+function weekBounds(week){
+  const a=mondayOf(parseYmd(S.profile.startDate)); a.setDate(a.getDate()+(week-1)*7);
+  const b=new Date(a); b.setDate(b.getDate()+6);
+  return [a,b];
+}
+function weekSessions(week){
+  const [a,b]=weekBounds(week), A=ymd(a), B=ymd(b);
+  return S.sessions.filter(s=>s.date>=A && s.date<=B);
+}
+function weekWalks(week){
+  const [a,b]=weekBounds(week); let n=0;
+  for(let i=0;i<7;i++){ const d=new Date(a); d.setDate(d.getDate()+i);
+    const lg=S.daily[ymd(d)];
+    if(lg && lg.steps>=S.targets.stepsLo) n++; }
+  return n;
+}
+/* which session is next when the user picks their own days */
+function nextDue(week){
+  const done=weekSessions(week);
+  const primary=(week%2===1)?'A':'B', secondary=primary==='A'?'B':'A';
+  const q=S.quota||{strength:3,core:1,walk:1};
+  const strengthDone=done.filter(s=>s.type==='A'||s.type==='B');
+  const coreDone=done.filter(s=>s.type==='C').length;
+  // rotation: primary, secondary, primary, secondary...
+  if(strengthDone.length < q.strength){
+    const last=strengthDone.length? strengthDone[strengthDone.length-1].type : null;
+    if(!last) return primary;
+    return last===primary? secondary : primary;
+  }
+  if(coreDone < q.core) return 'C';
+  return null; // quota met
+}
+function quotaState(week){
+  const done=weekSessions(week), q=S.quota||{strength:3,core:1,walk:1};
+  return {
+    strength:{ done:done.filter(s=>s.type==='A'||s.type==='B').length, goal:q.strength },
+    core:{ done:done.filter(s=>s.type==='C').length, goal:q.core },
+    walk:{ done:weekWalks(week), goal:q.walk }
+  };
+}
+function isFlex(){ return S && S.mode==='flex'; }
 function phaseFor(w){ return PHASES.find(p=>w>=p.w[0]&&w<=p.w[1]) || PHASES[3]; }
-function setsFor(code, exId){ return SET_OVERRIDE[code+':'+exId] || EX[exId].sets; }
-function restFor(exId){ return S.rest[exId] != null ? S.rest[exId] : EX[exId].rest; }
+function setsFor(code, exId){ return (!isBW() && SET_OVERRIDE[code+':'+exId]) || baseSets(exId); }
+function restFor(exId){ return S.rest[exId] != null ? S.rest[exId] : ((isBW() && EX[exId].restBW) || EX[exId].rest); }
 
 /* ---------------- date helpers ---------------- */
 const DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
@@ -400,6 +532,12 @@ function freshState(){
     profile:{ age:23, sex:'Male', height:170, weight:66, startWeight:66, startDate:ymd(today()), equipment:1 },
     targets:{ proteinLo:105, proteinHi:130, stepsLo:7000, stepsHi:10000, sleepLo:7, sleepHi:9 },
     rest:{},            // exId -> custom rest seconds
+    training:'dumbbell',// 'dumbbell' | 'bodyweight'. Old saves have no value and stay on dumbbell
+    cycle:1,            // goes up each time the 12 weeks restart
+    mode:'fixed',       // 'fixed' = assigned weekdays, 'flex' = weekly quota only
+    // slots by weekday, 0=Sun..6=Sat. S1 = primary strength, S2 = secondary strength
+    schedule:['R','S1','W','S2','R','S1','C'],
+    quota:{ strength:3, core:1, walk:1 },
     daily:{},           // 'YYYY-MM-DD' -> {protein, steps, sleep}
     sessions:[],        // completed workouts
     measures:[],        // {date, weight, waist, chest, arm, thigh}
@@ -427,7 +565,7 @@ function streak(){
   for(let i=0;i<400;i++){
     const key=ymd(d), w=weekNumber(d), p=dayPlan(w,d.getDay());
     const done = !!sessionOn(key);
-    const isRest = p.type==='REST';
+    const isRest = isFlex() ? true : p.type==='REST';
     const log = S.daily[key];
     const movedOnRecovery = p.type==='RECOVERY' && log && (log.steps>=S.targets.stepsLo);
     if(i===0){ // today does not break a streak yet
@@ -440,6 +578,10 @@ function streak(){
   return n;
 }
 function weekStats(week){
+  if(isFlex()){
+    const q=quotaState(week);
+    return { planned:q.strength.goal+q.core.goal, done:Math.min(q.strength.done,q.strength.goal)+Math.min(q.core.done,q.core.goal) };
+  }
   const start=mondayOf(parseYmd(S.profile.startDate)); start.setDate(start.getDate()+(week-1)*7);
   let planned=0, done=0;
   for(let i=0;i<7;i++){
@@ -499,6 +641,15 @@ function applyLang(root){
 
 /* patterns first, they run only when no exact match exists */
 const RULES=[
+  [/^You topped the range last session with reps left over\. (.+)$/, (m,a)=>'上次你已经做到次数上限，而且还有余力。'+(DICT[a]!==undefined?DICT[a]:a)],
+  [/^(\d{4}-\d{2}-\d{2}) · (.+)$/, (m,a,b)=>a+' · '+(DICT[b]!==undefined?DICT[b]:b)],
+  [/^(\d+)m · (\d+) sets(?: · (\d+) PR)?$/, (m,a,b,c)=>a+' 分钟 · '+b+' 组'+(c?' · '+c+' 个新纪录':'')],
+  [/^(.+) ✓$/, (m,a)=> DICT[a]!==undefined ? DICT[a]+' ✓' : m],
+  [/^(\d+) strength, (\d+) core, (\d+) rest\. That works\.$/,'$1 次力量、$2 次核心、$3 天休息。这样可以。'],
+  [/^(\d+) strength sessions a week, spread however you like\. Try not to stack three in a row\.$/,'每周 $1 次力量训练，怎么分配都行。尽量不要连着三天堆在一起。'],
+  [/^(\d+)\/(\d+) strength · (\d+)\/(\d+) core · (\d+)\/(\d+) walk$/,'力量 $1/$2 · 核心 $3/$4 · 走路 $5/$6'],
+  [/^(\d+) min · (\d+) sets · next up is (.+), whenever suits you\.$/,
+    (m,a,b,c)=>a+' 分钟 · '+b+' 组 · 下一课是'+(DICT[c]!==undefined?DICT[c]:c)+'，什么时候方便就什么时候练。'],
   [/^· (.+)$/, (m,a)=> DICT[a]!==undefined ? '· '+DICT[a] : m],
   [/^(\d+)\. (.+)$/, (m,a,b)=> DICT[b]!==undefined ? a+'. '+DICT[b] : m],
   [/^(\d+) × (\d+)–(\d+) (reps|sec)( each side)? · rest (\d+) s( · (.+))?$/,
@@ -554,6 +705,124 @@ const RULES=[
 ];
 
 const DICT = {
+  "Today — complete":"今天已完成",
+  "Training mode":"训练模式",
+  "Dumbbell":"哑铃",
+  "Restart from week 1":"从第 1 周重新开始",
+  "No equipment, little floor space. 2 sets per exercise in weeks 1 and 2, then 3.":"不用器械，不占空间。第 1、2 周每个动作 2 组，之后 3 组。",
+  "The original plan with one 7.5 kg dumbbell.":"原本的计划，用一只 7.5 公斤哑铃。",
+  "Switch to bodyweight mode?":"切换到无器械模式？",
+  "Switch to dumbbell mode?":"切换到哑铃模式？",
+  "All your old records stay.":"旧记录全部保留。",
+  "Switch and restart from week 1":"切换，并从第 1 周重新开始",
+  "Switch, keep the current week":"切换，周数不变",
+  "15–20 min":"15–20 分钟",
+  "25–30 min":"25–30 分钟",
+  "About three minutes. Do not skip it.":"大约三分钟，别跳过。",
+  "Core day cardio: 15–20 minutes of brisk walking, or marching in place indoors.":"核心日的有氧：快走 15–20 分钟，或在室内原地踏步。",
+  "Defaults: 30–45 s, which keeps the session short.":"默认 30–45 秒，这样整课不会拖长。",
+  "Add load this session.":"这次加重量。",
+  "Incline Push-up":"上斜俯卧撑",
+  "Seated Towel Row":"坐姿毛巾划船",
+  "Prone Y-T-W Raise":"俯卧 Y-T-W 抬臂",
+  "Wall Shoulder Tap":"靠墙摸肩",
+  "Glute Bridge":"臀桥",
+  "Split Squat":"分腿蹲",
+  "Prone Reverse Fly":"俯卧反向飞鸟",
+  "Bird Dog":"鸟狗式",
+  "Standing Calf Raise":"站姿提踵",
+  "Wall or sturdy table":"墙壁或稳固的桌子",
+  "Long towel + floor":"长毛巾 + 地板",
+  "Wall":"墙壁",
+  "Floor + wall for balance":"地板 + 扶墙保持平衡",
+  "Calves":"小腿",
+  "When 3 × 20 feels easy, lower for 3 seconds and pause at the bottom.":"3 组 20 次变轻松后，用 3 秒下蹲，并在底部停顿。",
+  "Use a lower surface: wall, then table, then the floor.":"换更低的支撑面：先墙壁，再桌子，最后地板。",
+  "Place your hands on a wall or a table that cannot slide.":"双手撑在墙上，或不会滑动的桌子上。",
+  "Step back until your body is one straight line.":"往后退，直到身体成一直线。",
+  "Lower your chest toward your hands.":"胸口向双手方向靠近。",
+  "Push back until your arms are straight.":"推回到手臂伸直。",
+  "The lower the surface, the harder it gets.":"支撑面越低，难度越高。",
+  "Using a table that moves.":"用了会移动的桌子。",
+  "Push harder with your feet, then hold each pull for 5 seconds.":"脚更用力往外蹬，之后每次拉住停 5 秒。",
+  "Sit tall with your knees slightly bent and loop a towel around your feet.":"坐直，膝盖微屈，把毛巾绕过脚底。",
+  "Hold both ends and push your feet away to make tension.":"双手抓住两端，脚往外蹬，把毛巾绷紧。",
+  "Pull your elbows back toward your hips against that tension for 3 seconds.":"顶着阻力，用 3 秒把手肘往髋部方向拉。",
+  "Return slowly while keeping the towel tight.":"慢慢放回，毛巾保持绷紧。",
+  "Your legs are the resistance, so you decide how hard it is.":"阻力来自你的腿，所以难度由你控制。",
+  "Squeeze your shoulder blades together at the back.":"拉到最后夹紧肩胛骨。",
+  "Keep breathing through every pull.":"每次拉的时候保持呼吸。",
+  "Rounding the back.":"弓背。",
+  "Letting the towel go slack.":"毛巾松掉。",
+  "Shrugging the shoulders.":"耸肩。",
+  "Hold each letter for 3 seconds before adding reps.":"先做到每个字母停 3 秒，再加次数。",
+  "Lie face down with your forehead on a folded towel.":"俯卧，额头垫在折好的毛巾上。",
+  "Lift your arms into a Y, then lower.":"双臂抬成 Y 形，再放下。",
+  "Lift them into a T, then lower.":"抬成 T 形，再放下。",
+  "Lift them into a W. All three letters count as one rep.":"抬成 W 形。三个字母做完算一次。",
+  "Thumbs point to the ceiling.":"拇指朝向天花板。",
+  "Move from the shoulder blades, not the hands.":"用肩胛骨带动，不是用手。",
+  "A small lift is enough.":"抬起一点点就够。",
+  "Lifting the chest high off the floor.":"胸口抬得太高。",
+  "Step your feet further from the wall, then tap more slowly.":"双脚离墙更远，之后放慢摸肩速度。",
+  "Put both hands on a wall at shoulder height and lean in.":"双手撑墙，与肩同高，身体前倾。",
+  "Walk your feet back until your body is one straight line.":"双脚往后走，直到身体成一直线。",
+  "Lift one hand and tap the opposite shoulder.":"抬起一只手，轻拍对侧肩膀。",
+  "Put it back with control and switch sides.":"有控制地放回，然后换边。",
+  "Keep your hips still.":"髋部保持不动。",
+  "Push the wall away with the supporting arm.":"支撑的手用力推墙。",
+  "Feet wider makes it easier.":"双脚站宽一点会比较容易。",
+  "Twisting the hips.":"髋部扭转。",
+  "Letting the shoulders sink.":"肩膀塌下去。",
+  "Add a 2 second squeeze at the top, then try one leg at a time.":"先在顶端夹紧 2 秒，之后尝试单腿。",
+  "Keep your knees in line with your toes.":"膝盖与脚尖保持同一方向。",
+  "Lower for 3 seconds and pause at the bottom.":"用 3 秒下蹲，并在底部停顿。",
+  "Stand with one foot a long step in front of the other.":"双脚前后站开一大步。",
+  "Lower straight down until the back knee is close to the floor.":"垂直下蹲，直到后膝接近地面。",
+  "Finish all reps, then switch legs.":"做完全部次数后换腿。",
+  "Go only as low as you can control.":"只蹲到自己能控制的深度。",
+  "Dropping the back knee onto the floor.":"后膝直接砸到地上。",
+  "Hold the top for 3 seconds before adding reps.":"先做到顶端停 3 秒，再加次数。",
+  "Stretch your arms out to the sides, thumbs up.":"双臂向两侧伸直，拇指朝上。",
+  "Lift both arms by squeezing your shoulder blades together.":"夹紧肩胛骨，把双臂抬起。",
+  "Lower slowly.":"慢慢放下。",
+  "Keep your neck long and your forehead down.":"脖子放松拉长，额头不要抬起。",
+  "Hold each reach for 5 seconds.":"每次伸展停 5 秒。",
+  "Start on your hands and knees.":"双手和双膝撑地。",
+  "Reach one arm forward and the opposite leg back.":"一只手向前伸，对侧腿向后伸。",
+  "Hold for 2 seconds without letting the hips tilt.":"停 2 秒，髋部不要倾斜。",
+  "Reach long, not high.":"往远处伸，不是往高处抬。",
+  "Pause 2 seconds at the top, then try one leg at a time.":"在顶端停 2 秒，之后尝试单腿。",
+  "Stand tall with your fingertips on a wall.":"站直，指尖扶墙。",
+  "Rise onto the balls of your feet as high as you can.":"踮起脚尖，尽量抬高。",
+  "Pause for 1 second at the top.":"在顶端停 1 秒。",
+  "Lower slowly until your heels touch.":"慢慢放下，直到脚跟着地。",
+  "Keep your ankles straight, do not roll outward.":"脚踝保持正直，不要往外翻。",
+  "Bouncing at the bottom.":"在底部弹震。",
+  "Leaning on the wall.":"整个人靠在墙上。",
+  "Schedule":"训练安排",
+  "Fixed days":"固定星期",
+  "Weekly quota":"每周配额",
+  "No assigned weekdays. The app tells you which session is next, you train when it suits you, and the week counts as done once the quota is hit.":"不指定星期几。应用会告诉你下一课是哪一课，你什么时候方便就什么时候练，配额练满这周就算完成。",
+  "Each weekday gets a fixed slot. Drag your life around it, or switch to weekly quota if your timetable moves.":"每个星期几都有固定安排。作息稳定就用这个；课表常变就切换到每周配额。",
+  "Strength 1":"力量课 1","Strength 2":"力量课 2","Core + cardio":"核心 + 有氧","Walk":"走路","Rest":"休息",
+  "Strength sessions":"力量训练","Walking days":"走路天数","Core + cardio":"核心 + 有氧",
+  "This week's quota":"本周配额",
+  "Quota met":"配额已完成",
+  "You have hit this week's target. Rest, walk, or train again if you feel good. Nothing here is owed.":"本周目标已经达成。休息、走走，状态好也可以再练一课。这里不存在欠账。",
+  "Train anyway":"照样练一课",
+  "Quota met. Anything else this week is a bonus, not a debt.":"配额已达成。本周再练都是额外收获，不是欠的债。",
+  "Train on whichever days suit you. Only the weekly total matters.":"哪天方便就哪天练，只看一周的总量。",
+  "Next up":"下一课",
+  "Strength 1 and Strength 2 alternate A and B each week automatically, so you never have to think about which one is due.":"力量课 1 和力量课 2 每周会自动在 A、B 之间轮换，你不用去记这周该练哪个。",
+  "Fewer than 2 strength days a week is not enough to drive progress.":"每周少于 2 次力量训练，不足以推动进步。",
+  "More than 4 strength days as a beginner will outrun your recovery.":"新手每周超过 4 次力量训练，恢复会跟不上。",
+  "Leave at least one full rest day.":"至少留一天完全休息。",
+  "Three strength days back to back. Put a walk or rest day in between.":"连续三天力量训练。中间插一天走路或休息。",
+  "Fewer than 2 strength sessions a week is not enough to drive progress.":"每周少于 2 次力量训练，不足以推动进步。",
+  "More than 4 strength sessions a week will outrun your recovery as a beginner.":"新手每周超过 4 次力量训练，恢复会跟不上。",
+  "No fixed weekdays in this mode. A week counts as complete once the strength and core totals are met.":"这个模式没有固定星期。力量和核心的次数练满，这一周就算完成。",
+  "Sunday":"星期日","Monday":"星期一","Tuesday":"星期二","Wednesday":"星期三","Thursday":"星期四","Friday":"星期五","Saturday":"星期六",
   "40–50 min":"40–50 分钟",
   "40–55 min":"40–55 分钟",
   "Holding the breath.":"憋气。",
@@ -983,8 +1252,9 @@ function go(t){ TAB=t; SHEET=null; render(); window.scrollTo(0,0); }
 
 /* ---------------- HOME ---------------- */
 function viewHome(){
-  const d=today(), w=weekNumber(d), plan=dayPlan(w,d.getDay()), lg=todayLog();
+  const d=today(), w=weekNumber(d), lg=todayLog();
   const done=sessionOn(ymd(d));
+  const plan = isFlex() ? {type:(nextDue(w)||'REST'), flex:true} : dayPlan(w,d.getDay());
   const ws=weekStats(w), st=streak(), tg=S.targets;
   const cw=currentWeight(), sw=S.profile.startWeight;
   const hour=d.getHours();
@@ -995,6 +1265,8 @@ function viewHome(){
     <div class="small muted" style="margin-bottom:10px">${greet}, Calvin.</div>
     ${heroCard(plan, done)}
   </div>
+
+  ${isFlex()?quotaCard(w):''}
 
   <div class="sec">
     <div class="sec-h">Today's targets</div>
@@ -1016,7 +1288,7 @@ function viewHome(){
     </div>
   </div>
 
-  ${(d.getDay()===0 && !S.checkins.find(c=>c.week===w)) ? `
+  ${(d.getDay()===0 && !checkinFor(w)) ? `
   <div class="sec"><div class="card">
     <div class="mid">Week ${w} check-in</div>
     <div class="small muted" style="margin:4px 0 12px">Nine quick questions, then I write your summary for next week.</div>
@@ -1028,7 +1300,32 @@ function viewHome(){
   </div>`;
 }
 
+function quotaCard(w){
+  const q=quotaState(w);
+  const row=(name,o)=>`<div>
+    <div class="row"><div class="small" style="font-weight:600">${name}</div>
+      <div class="small num muted">${Math.min(o.done,o.goal)} / ${o.goal}${o.done>o.goal?' (+'+(o.done-o.goal)+')':''}</div></div>
+    <div style="margin-top:6px">${bar(o.done/o.goal*100, o.done>=o.goal?'pine':'')}</div></div>`;
+  const met = q.strength.done>=q.strength.goal && q.core.done>=q.core.goal;
+  return `<div class="sec">
+    <div class="sec-h">This week's quota</div>
+    <div class="card stack">
+      ${row('Strength sessions', q.strength)}
+      ${row('Core + cardio', q.core)}
+      ${row('Walking days', q.walk)}
+      <div class="tiny muted">${met?'Quota met. Anything else this week is a bonus, not a debt.':'Train on whichever days suit you. Only the weekly total matters.'}</div>
+    </div>
+  </div>`;
+}
 function heroCard(plan, done){
+  if(plan.flex && plan.type==='REST'){
+    return `<div class="hero rest-hero"><div class="body">
+      <div class="label" style="color:#b7ded4">Today</div>
+      <div class="kind">Quota met</div>
+      <div class="meta">You have hit this week's target. Rest, walk, or train again if you feel good. Nothing here is owed.</div>
+      <div style="margin-top:16px"><button class="btn ghost" style="border-color:#2f6a5c;color:#fff" data-tab="workout">Train anyway</button></div>
+    </div></div>`;
+  }
   if(plan.type==='REST'){
     return `<div class="hero rest-hero"><div class="body">
       <div class="label" style="color:#b7ded4">Today</div>
@@ -1048,7 +1345,16 @@ function heroCard(plan, done){
       <div class="tiny num" style="color:#b7ded4;margin-top:6px">${lg.steps.toLocaleString()} steps logged</div>
     </div></div>`;
   }
-  const W=WORKOUTS[plan.type];
+  const W=workout(plan.type);
+  if(done && plan.flex){
+    const s=sessionOn(ymd(today())), W2=workout(s.type);
+    return `<div class="hero"><div class="body">
+      <div class="label" style="color:#98a3ad">Today — complete</div>
+      <div class="kind">${esc(W2.title)} ✓</div>
+      <div class="meta">${Math.round(s.durationSec/60)} min · ${s.totalSets} sets · next up is ${esc(workout(plan.type).title)}, whenever suits you.</div>
+      <div style="margin-top:16px"><button class="btn ghost" style="border-color:#3a424b;color:#fff" data-tab="progress">See progress</button></div>
+    </div></div>`;
+  }
   if(done){
     const s=sessionOn(ymd(today()));
     return `<div class="hero"><div class="body">
@@ -1060,7 +1366,7 @@ function heroCard(plan, done){
   }
   const list=W.exs.map(id=>`<li>${esc(EX[id].name)}</li>`).join('');
   return `<div class="hero"><div class="body">
-    <div class="label" style="color:#98a3ad">Today</div>
+    <div class="label" style="color:#98a3ad">${plan.flex?'Next up':'Today'}</div>
     <div class="kind">${esc(W.title)}</div>
     <div class="meta">${W.dur} · ${W.exs.length} exercises · warm-up included</div>
     <ol>${list}</ol>
@@ -1093,7 +1399,7 @@ function quickBtns(key){
 function viewWorkout(){
   const d=today(), w=weekNumber(d), plan=dayPlan(w,d.getDay());
   const cards = ['A','B','C'].map(code=>{
-    const W=WORKOUTS[code], isToday = plan.type===code;
+    const W=workout(code), isToday = plan.type===code;
     const list=W.exs.map(id=>{
       const e=EX[id], n=setsFor(code,id);
       return `<div class="row" style="padding:8px 0;border-top:1px solid var(--line)">
@@ -1113,7 +1419,7 @@ function viewWorkout(){
   return `
   <div class="sec">
     <div class="sec-h">Warm-up, every session</div>
-    <div class="card"><div class="stack small">${WARMUP.map(x=>'<div>· '+esc(x)+'</div>').join('')}</div>
+    <div class="card"><div class="stack small">${warmup().map(x=>'<div>· '+esc(x)+'</div>').join('')}</div>
     <div class="tiny muted" style="margin-top:10px">Then rest about 30 seconds and start exercise 1.</div></div>
   </div>
   <div class="sec">
@@ -1122,19 +1428,20 @@ function viewWorkout(){
   </div>
   <div class="sec">
     <div class="sec-h">Exercise library</div>
-    <div class="stack">${Object.keys(EX).map(id=>`
+    <div class="stack">${libraryIds().map(id=>`
       <button class="card row" data-sheet="ex:${id}" style="text-align:left">
         <div><div class="small" style="font-weight:600">${esc(EX[id].name)}</div>
         <div class="tiny muted">${esc(EX[id].mus.slice(0,3).join(' · '))}</div></div>
         <div class="muted">›</div></button>`).join('')}</div>
   </div>
   <div class="sec">
-    <div class="note blue">Saturday cardio: 30–45 minutes of brisk walking. Indoors, 20–30 minutes of marching in place does the job. Nothing intense is required.</div>
+    <div class="note blue">${isBW()?'Core day cardio: 15–20 minutes of brisk walking, or marching in place indoors.':'Saturday cardio: 30–45 minutes of brisk walking. Indoors, 20–30 minutes of marching in place does the job. Nothing intense is required.'}</div>
   </div>`;
 }
 
 /* ---------------- PLAN ---------------- */
 function viewPlan(){
+  if(isFlex()) return viewPlanFlex();
   const now=today(), cw=weekNumber(now), start=mondayOf(parseYmd(S.profile.startDate));
   let weeks='';
   for(let w=1;w<=12;w++){
@@ -1179,6 +1486,36 @@ function viewPlan(){
   </div>`;
 }
 
+
+function viewPlanFlex(){
+  const cw=weekNumber(today());
+  let rows='';
+  for(let w=1;w<=12;w++){
+    const q=quotaState(w), past=w<cw, cur=w===cw;
+    const pct=Math.min(100,(q.strength.done/Math.max(1,q.strength.goal))*100);
+    const state = cur?'current':(past?'past':'future');
+    const sess=weekSessions(w).map(s=>`<span class="pill ${workout(s.type)?workout(s.type).cls:''}">${s.type==='C'?'Core':s.type}</span>`).join(' ');
+    rows+=`<div class="card" style="${cur?'border-color:var(--ink);border-width:2px':''};opacity:${state==='future'?0.55:1}">
+      <div class="row"><div class="mid">Week ${w}</div>
+        <div class="tiny num muted">${q.strength.done}/${q.strength.goal} strength · ${q.core.done}/${q.core.goal} core · ${q.walk.done}/${q.walk.goal} walk</div></div>
+      <div style="margin-top:8px">${bar(pct, q.strength.done>=q.strength.goal?'pine':'')}</div>
+      ${sess?`<div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap">${sess}</div>`:''}
+    </div>`;
+  }
+  const phases = PHASES.map(p=>{
+    const on = cw>=p.w[0]&&cw<=p.w[1];
+    return `<div class="card" style="${on?'border-color:var(--ink);border-width:2px':''}">
+      <div class="row"><div class="mid">${esc(p.name)}</div><span class="pill">W${p.w[0]}–${p.w[1]}</span></div>
+      <div class="small muted" style="margin-top:6px">${esc(p.goal)}</div></div>`;
+  }).join('');
+  return `<div class="sec">
+    <div class="sec-h">Weekly quota</div>
+    <div class="stack">${rows}</div>
+    <div class="tiny muted" style="margin-top:10px">No fixed weekdays in this mode. A week counts as complete once the strength and core totals are met.</div>
+  </div>
+  <div class="sec"><div class="sec-h">Phases</div><div class="stack">${phases}</div></div>`;
+}
+
 /* ---------------- PROGRESS ---------------- */
 function sparkline(vals, color){
   if(vals.length<2) return `<div class="tiny muted">Two entries and this becomes a chart.</div>`;
@@ -1203,7 +1540,7 @@ function viewProgress(){
   const last=latestMeasure();
 
   // strength: best set per tracked lift
-  const tracked=['pushup','row','press','squat','bss','lateral','floorpress','rdl'];
+  const tracked=isBW()? libraryIds() : ['pushup','row','press','squat','bss','lateral','floorpress','rdl'];
   const strength=tracked.map(id=>{
     const first=firstReps(id), best=S.bests[id];
     if(!best) return `<div class="row" style="padding:9px 0;border-top:1px solid var(--line)">
@@ -1269,7 +1606,7 @@ function viewProgress(){
   ${S.sessions.length?`<div class="sec"><div class="sec-h">Session log</div>
     <div class="card">${[...S.sessions].reverse().slice(0,12).map(s=>`
       <div class="row" style="padding:9px 0;border-top:1px solid var(--line)">
-        <div class="small">${esc(s.date)} · ${esc(WORKOUTS[s.type]?WORKOUTS[s.type].title:s.type)}</div>
+        <div class="small">${esc(s.date)} · ${esc(workout(s.type)?workout(s.type).title:s.type)}</div>
         <div class="tiny num muted">${Math.round(s.durationSec/60)}m · ${s.totalSets} sets${s.prs.length?' · '+s.prs.length+' PR':''}</div>
       </div>`).join('')}</div></div>`:''}`;
 }
@@ -1278,10 +1615,91 @@ function firstReps(id){
   return null;
 }
 
+
+/* ---------------- schedule editors ---------------- */
+const SLOT_LABEL={S1:'Strength 1',S2:'Strength 2',C:'Core + cardio',W:'Walk',R:'Rest'};
+const SLOT_SHORT={S1:'S1',S2:'S2',C:'Core',W:'Walk',R:'Rest'};
+function dayEditor(){
+  const sched=S.schedule;
+  const rows=[1,2,3,4,5,6,0].map(dow=>`
+    <div class="row" style="padding:9px 0;border-top:1px solid var(--line)">
+      <div class="small" style="width:88px;font-weight:600">${DAYS[dow]}</div>
+      <select data-day="${dow}" style="flex:1;font-family:var(--f-body);font-size:15px;padding:9px 10px">
+        ${SLOTS.map(s=>`<option value="${s}" ${sched[dow]===s?'selected':''}>${SLOT_LABEL[s]}</option>`).join('')}
+      </select>
+    </div>`).join('');
+  const c=scheduleCheck();
+  return `<div class="card">
+    ${rows}
+    <div class="${c.ok?'note pine':'note'}" style="margin-top:14px">${c.msg}</div>
+    <div class="tiny muted" style="margin-top:10px">Strength 1 and Strength 2 alternate A and B each week automatically, so you never have to think about which one is due.</div>
+  </div>`;
+}
+function scheduleCheck(){
+  const s=S.schedule;
+  const strength=s.filter(x=>x==='S1'||x==='S2').length;
+  const core=s.filter(x=>x==='C').length, rest=s.filter(x=>x==='R').length;
+  const msgs=[]; let ok=true;
+  if(strength<2){ ok=false; msgs.push('Fewer than 2 strength days a week is not enough to drive progress.'); }
+  if(strength>4){ ok=false; msgs.push('More than 4 strength days as a beginner will outrun your recovery.'); }
+  if(rest<1){ ok=false; msgs.push('Leave at least one full rest day.'); }
+  // three strength days in a row
+  let run=0, worst=0;
+  for(let i=0;i<14;i++){ const x=s[i%7]; if(x==='S1'||x==='S2'){ run++; worst=Math.max(worst,run); } else run=0; }
+  if(worst>=3){ ok=false; msgs.push('Three strength days back to back. Put a walk or rest day in between.'); }
+  if(ok) msgs.push(strength+' strength, '+core+' core, '+rest+' rest. That works.');
+  return {ok, msg:msgs.join(' ')};
+}
+function quotaEditor(){
+  const q=S.quota;
+  const row=(k,name,lo,hi)=>`<div class="row" style="padding:10px 0;border-top:1px solid var(--line)">
+    <div class="small" style="font-weight:600;flex:1">${name}</div>
+    <div class="stepper" style="width:auto">
+      <button data-quota="${k}:-1" style="width:42px;height:42px">−</button>
+      <div class="num" style="width:36px;text-align:center;font-size:20px;font-weight:700">${q[k]}</div>
+      <button data-quota="${k}:1" style="width:42px;height:42px">+</button>
+    </div></div>`;
+  const warn = q.strength>4 ? 'More than 4 strength sessions a week will outrun your recovery as a beginner.'
+    : q.strength<2 ? 'Fewer than 2 strength sessions a week is not enough to drive progress.'
+    : q.strength+' strength sessions a week, spread however you like. Try not to stack three in a row.';
+  return `<div class="card">
+    ${row('strength','Strength sessions')}
+    ${row('core','Core + cardio')}
+    ${row('walk','Walking days')}
+    <div class="${(q.strength>=2&&q.strength<=4)?'note pine':'note'}" style="margin-top:12px">${warn}</div>
+  </div>`;
+}
+
 /* ---------------- SETTINGS ---------------- */
 function viewSettings(){
   const p=S.profile;
   return `
+  <div class="sec">
+    <div class="sec-h">Training mode</div>
+    <div class="card">
+      <div class="seg">
+        <button data-training="bodyweight" class="${isBW()?'on':''}">Bodyweight</button>
+        <button data-training="dumbbell" class="${!isBW()?'on':''}">Dumbbell</button>
+      </div>
+      <div class="tiny muted" style="margin-top:10px">${isBW()
+        ?'No equipment, little floor space. 2 sets per exercise in weeks 1 and 2, then 3.'
+        :'The original plan with one 7.5 kg dumbbell.'}</div>
+      <div style="margin-top:12px"><button class="btn ghost" data-act="restart">Restart from week 1</button></div>
+    </div>
+  </div>
+  <div class="sec">
+    <div class="sec-h">Schedule</div>
+    <div class="card">
+      <div class="seg">
+        <button data-mode="fixed" class="${!isFlex()?'on':''}">Fixed days</button>
+        <button data-mode="flex" class="${isFlex()?'on':''}">Weekly quota</button>
+      </div>
+      <div class="tiny muted" style="margin-top:10px">${isFlex()
+        ?'No assigned weekdays. The app tells you which session is next, you train when it suits you, and the week counts as done once the quota is hit.'
+        :'Each weekday gets a fixed slot. Drag your life around it, or switch to weekly quota if your timetable moves.'}</div>
+    </div>
+    ${isFlex()? quotaEditor() : dayEditor()}
+  </div>
   <div class="sec">
     <div class="sec-h">Language</div>
     <div class="card"><div class="seg">
@@ -1311,7 +1729,7 @@ function viewSettings(){
       <div class="field"><span class="label">Steps high</span><input type="number" data-targ="stepsHi" value="${S.targets.stepsHi}"></div>
     </div>
   </div>
-  <div class="sec">
+  ${isBW()?'':`  <div class="sec">
     <div class="sec-h">Equipment</div>
     <div class="card">
       <div class="seg">
@@ -1320,14 +1738,14 @@ function viewSettings(){
       </div>
       <div class="tiny muted" style="margin-top:10px">Level 2 switches the progression advice from tempo tricks to adding load. The session structure stays the same.</div>
     </div>
-  </div>
+  </div>`}
   <div class="sec">
     <div class="sec-h">Rest timers</div>
     <div class="card stack">
-      ${['squat','row','lateral','curl'].map(id=>`<div class="field">
+      ${(isBW()?['squat','towelrow','splitsq','ytw']:['squat','row','lateral','curl']).map(id=>`<div class="field">
         <span class="label">${esc(EX[id].name)}</span>
         <input type="number" data-rest="${id}" value="${restFor(id)}"></div>`).join('')}
-      <div class="tiny muted">Defaults: 90 s for big lifts, 60 s for the small ones, 45–60 s for lateral raises.</div>
+      <div class="tiny muted">${isBW()?'Defaults: 30–45 s, which keeps the session short.':'Defaults: 90 s for big lifts, 60 s for the small ones, 45–60 s for lateral raises.'}</div>
     </div>
   </div>
   <div class="sec">
@@ -1348,7 +1766,7 @@ function startWorkout(code){
 function setsDone(exId){ return S.active.sets.filter(x=>x.ex===exId).length; }
 
 function renderRunner(){
-  const A=S.active, W=WORKOUTS[A.type], list=W.exs;
+  const A=S.active, W=workout(A.type), list=W.exs;
   const totalSets=list.reduce((n,id)=>n+setsFor(A.type,id),0);
   const doneSets=A.sets.length;
   const mins=Math.floor((Date.now()-A.startedAt)/60000);
@@ -1359,8 +1777,8 @@ function renderRunner(){
   if(!A.warmup){
     body=`<div class="sec"><div class="card">
       <div class="mid">Warm-up</div>
-      <div class="small muted" style="margin:4px 0 12px">About six minutes. This is most of your injury insurance, do not skip it.</div>
-      <div class="stack small">${WARMUP.map(x=>'<div>· '+esc(x)+'</div>').join('')}</div>
+      <div class="small muted" style="margin:4px 0 12px">${isBW()?'About three minutes. Do not skip it.':'About six minutes. This is most of your injury insurance, do not skip it.'}</div>
+      <div class="stack small">${warmup().map(x=>'<div>· '+esc(x)+'</div>').join('')}</div>
       <div style="margin-top:16px"><button class="btn" data-act="warmup">Warm-up done</button></div>
     </div></div>`;
   } else {
@@ -1412,7 +1830,7 @@ function currentExerciseCard(id, n, d){
     </div>
     <div class="setdots">${dots}</div>
     ${last?`<div class="tiny muted num" style="margin-top:10px">Last time: ${esc(last)}</div>`:''}
-    ${prog?`<div class="note" style="margin-top:10px">You topped the range last session with reps left over. ${esc(S.profile.equipment==2?'Add load this session.':e.prog)}</div>`:''}
+    ${prog?`<div class="note" style="margin-top:10px">You topped the range last session with reps left over. ${esc(!isBW()&&S.profile.equipment==2?'Add load this session.':progText(e))}</div>`:''}
     ${e.heavy?`<div class="note" style="margin-top:10px">${esc(e.prog)}</div>`:''}
     ${e.alt?`<div class="note blue" style="margin-top:10px">${esc(e.alt)}</div>`:''}
 
@@ -1495,7 +1913,7 @@ function mountTimer(){
 
 /* ---------------- completion ---------------- */
 function completionHTML(){
-  const A=S.active, W=WORKOUTS[A.type];
+  const A=S.active, W=workout(A.type);
   const mins=Math.max(1,Math.round((Date.now()-A.startedAt)/60000));
   const exCount=new Set(A.sets.map(s=>s.ex)).size;
   const msgs= isZH() ? [
@@ -1543,7 +1961,7 @@ function finishWorkout(){
 }
 function closeSession(){
   const A=S.active;
-  const rec={ date:A.date, type:A.type, durationSec:Math.round((Date.now()-A.startedAt)/1000),
+  const rec={ date:A.date, type:A.type, training:S.training, durationSec:Math.round((Date.now()-A.startedAt)/1000),
     sets:A.sets, totalSets:A.sets.length, prs:A.prs||[] };
   const i=S.sessions.findIndex(s=>s.date===rec.date && s.type===rec.type);
   if(i>=0) S.sessions[i]=rec; else S.sessions.push(rec);
@@ -1560,20 +1978,32 @@ function mountSheet(){
   applyLang(node);
   node.addEventListener('click',ev=>{ if(ev.target===node){ SHEET=null; node.remove(); } });
   node.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>{ SHEET=null; node.remove(); });
+  node.querySelectorAll('[data-switch]').forEach(b=>b.onclick=()=>{
+    S.training=SHEET.to; if(b.dataset.switch==='restart') restartPlan();
+    SHEET=null; node.remove(); saveState(); render();
+  });
   node.querySelectorAll('[data-save]').forEach(b=>b.onclick=()=>saveSheet(b.dataset.save, node));
 }
 function sheetHTML(){
   if(SHEET.kind==='ex'){
     const e=EX[SHEET.id];
     return `<h3>${esc(e.name)}</h3>
-    <div class="tiny num muted">${e.sets} × ${e.lo}–${e.hi}${e.time?' sec':' reps'}${e.side?' each side':''} · rest ${restFor(SHEET.id)} s · ${esc(e.kit)}</div>
+    <div class="tiny num muted">${baseSets(SHEET.id)} × ${e.lo}–${e.hi}${e.time?' sec':' reps'}${e.side?' each side':''} · rest ${restFor(SHEET.id)} s · ${esc(e.kit)}</div>
     <h4>How to perform</h4><ul>${e.how.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>
     <h4>Form tips</h4><ul>${e.tips.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>
     <h4>Common mistakes</h4><ul>${e.miss.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>
     <h4>Target muscles</h4><ul>${e.mus.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>
-    <h4>When it gets easy</h4><div class="note">${esc(e.prog)}</div>
+    <h4>When it gets easy</h4><div class="note">${esc(progText(e))}</div>
     ${e.alt?`<div class="note blue" style="margin-top:10px">${esc(e.alt)}</div>`:''}
     <div style="margin-top:20px"><button class="btn dark" data-close="1">Close</button></div>`;
+  }
+  if(SHEET.kind==='switch'){
+    return `<h3>${SHEET.to==='bodyweight'?'Switch to bodyweight mode?':'Switch to dumbbell mode?'}</h3>
+    <div class="small muted">All your old records stay.</div>
+    <div class="stack" style="margin-top:18px">
+      <button class="btn" data-switch="restart">Switch and restart from week 1</button>
+      <button class="btn ghost" data-switch="keep">Switch, keep the current week</button>
+      <button class="link" data-close="1">Cancel</button></div>`;
   }
   if(SHEET.kind==='measure'){
     const l=latestMeasure()||{};
@@ -1639,11 +2069,11 @@ function saveSheet(kind,node){
   }
   if(kind==='checkin'){
     const w=weekNumber(today());
-    const c={ week:w, workouts:num('ci_workouts')||0, weight:num('ci_weight'), waist:num('ci_waist'),
+    const c={ week:w, cycle:S.cycle||1, workouts:num('ci_workouts')||0, weight:num('ci_weight'), waist:num('ci_waist'),
       energy:pickVal(node,'energy'), hard:pickVal(node,'hard'), pain:pickVal(node,'pain'),
       best:(node.querySelector('#ci_best')||{}).value||'', sleep:pickVal(node,'sleep'), protein:pickVal(node,'protein') };
     c.summary=buildSummary(c);
-    const i=S.checkins.findIndex(x=>x.week===w);
+    const i=S.checkins.findIndex(x=>x.week===w && (x.cycle||1)===c.cycle);
     if(i>=0) S.checkins[i]=c; else S.checkins.push(c);
     if(c.weight||c.waist){
       const e={date:ymd(today()), weight:c.weight, waist:c.waist};
@@ -1660,7 +2090,7 @@ function buildSummary(c){
   if(c.workouts>=st.planned) out.push(`Full week, ${c.workouts}/${st.planned} sessions done.`);
   else if(c.workouts>0) out.push(`${c.workouts}/${st.planned} sessions. Not perfect, and it still counts. Pick up the normal schedule, do not double anything.`);
   else out.push('No sessions this week. Restart at the next scheduled day, same weights, no punishment.');
-  const prev=S.checkins.find(x=>x.week===c.week-1);
+  const prev=checkinFor(c.week-1);
   if(prev&&prev.waist&&c.waist){
     const d=+(c.waist-prev.waist).toFixed(1);
     out.push(d<0?`Waist down ${Math.abs(d)} cm.`:(d>0?`Waist up ${d} cm, watch portions rather than cutting food hard.`:'Waist holding steady.'));
@@ -1682,7 +2112,7 @@ function buildSummaryZH(c){
   if(c.workouts>=st.planned) out.push('完整的一周，'+c.workouts+'/'+st.planned+' 次训练全部完成。');
   else if(c.workouts>0) out.push(c.workouts+'/'+st.planned+' 次。不完美，但依然算数。按正常计划继续，不用补练。');
   else out.push('这周一次都没练。下一个训练日照常开始，重量不变，也不用惩罚自己。');
-  const prev=S.checkins.find(x=>x.week===c.week-1);
+  const prev=checkinFor(c.week-1);
   if(prev&&prev.waist&&c.waist){
     const d=+(c.waist-prev.waist).toFixed(1);
     out.push(d<0?('腰围下降 '+Math.abs(d)+' 厘米。'):(d>0?('腰围上升 '+d+' 厘米，先控制份量，不要急着大幅节食。'):'腰围保持稳定。'));
@@ -1807,12 +2237,27 @@ function bindAll(){
   });
   document.querySelectorAll('[data-act]').forEach(b=>b.onclick=()=>act(b.dataset.act));
   document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+  document.querySelectorAll('[data-training]').forEach(b=>b.onclick=()=>{
+    if(b.dataset.training===S.training) return;
+    SHEET={kind:'switch',to:b.dataset.training}; mountSheet();
+  });
+  document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{ S.mode=b.dataset.mode; saveState(); render(); });
+  document.querySelectorAll('[data-day]').forEach(sel=>sel.onchange=()=>{
+    S.schedule[Number(sel.dataset.day)]=sel.value; saveState(); render();
+  });
+  document.querySelectorAll('[data-quota]').forEach(b=>b.onclick=()=>{
+    const [k,d]=b.dataset.quota.split(':');
+    S.quota[k]=Math.max(0,Math.min(7,S.quota[k]+Number(d))); saveState(); render();
+  });
   applyLang(document.body);
 }
+/* week 1 becomes the current week. Sessions, bests and measurements are untouched. */
+function restartPlan(){ S.profile.startDate=ymd(mondayOf(today())); S.cycle=(S.cycle||1)+1; }
+function checkinFor(week){ return S.checkins.find(c=>c.week===week && (c.cycle||1)===(S.cycle||1)); }
 function act(a){
   const A=S.active;
   if(a==='warmup'){ A.warmup=true; saveState(); renderRunner(); return; }
-  if(a==='startset'){ const id=WORKOUTS[A.type].exs[A.idx]; A.entry={ex:id, reps:suggestReps(id), diff:'Normal'}; saveState(); renderRunner(); return; }
+  if(a==='startset'){ const id=workout(A.type).exs[A.idx]; A.entry={ex:id, reps:suggestReps(id), diff:'Normal'}; saveState(); renderRunner(); return; }
   if(a==='cancelset'){ A.entry=null; renderRunner(); return; }
   if(a==='completeset'){
     const i=$('#repsIn'); const reps=Math.max(0,Number(i?i.value:A.entry.reps));
@@ -1820,16 +2265,20 @@ function act(a){
     A.sets.push({ex:id, reps, diff:A.entry.diff||'Normal'});
     A.entry=null;
     const n=setsFor(A.type,id), d=setsDone(id);
-    if(d>=n){ if(A.idx < WORKOUTS[A.type].exs.length-1) A.idx++; }
+    if(d>=n){ if(A.idx < workout(A.type).exs.length-1) A.idx++; }
     saveState(); renderRunner();
-    if(d<n || A.idx<WORKOUTS[A.type].exs.length) startTimer(restFor(id), e.name);
+    if(d<n || A.idx<workout(A.type).exs.length) startTimer(restFor(id), e.name);
     return;
   }
-  if(a==='nextex'){ if(A.idx<WORKOUTS[A.type].exs.length-1) A.idx++; saveState(); renderRunner(); window.scrollTo(0,0); return; }
-  if(a==='skipex'){ if(A.idx<WORKOUTS[A.type].exs.length-1){A.idx++; saveState(); renderRunner(); window.scrollTo(0,0);} return; }
+  if(a==='nextex'){ if(A.idx<workout(A.type).exs.length-1) A.idx++; saveState(); renderRunner(); window.scrollTo(0,0); return; }
+  if(a==='skipex'){ if(A.idx<workout(A.type).exs.length-1){A.idx++; saveState(); renderRunner(); window.scrollTo(0,0);} return; }
   if(a==='finish'){ if(!A.sets.length){ if(!confirm(isZH()?'还没有记录任何一组，确定结束吗？':'No sets logged. Finish anyway?')) return; } finishWorkout(); return; }
   if(a==='closesession'){ closeSession(); return; }
   if(a==='abandon'){ if(confirm(isZH()?'取消本次训练？已记录的组数会被丢弃。':'Cancel this session? Logged sets will be discarded.')){ stopTimer(); S.active=null; saveState(); TAB='home'; render(); } return; }
+  if(a==='restart'){
+    if(confirm(isZH()?'从第 1 周重新开始？旧记录会保留。':'Restart from week 1? Your old records stay.')){ restartPlan(); saveState(); render(); }
+    return;
+  }
   if(a==='export'){
     const t=JSON.stringify(S);
     navigator.clipboard? navigator.clipboard.writeText(t).then(()=>alert(isZH()?'备份已复制，粘贴到安全的地方保存。':'Backup copied. Paste it somewhere safe.'),()=>alert(t)) : alert(t);
@@ -1856,7 +2305,25 @@ function act(a){
 })();
 </script>
 <script>
-if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>{
+    navigator.serviceWorker.register('sw.js').then(reg=>{
+      reg.update();
+      // A waiting worker means a newer build is ready. Take it immediately.
+      if(reg.waiting) reg.waiting.postMessage('skipWaiting');
+      reg.addEventListener('updatefound',()=>{
+        const sw=reg.installing;
+        if(sw) sw.addEventListener('statechange',()=>{
+          if(sw.state==='installed' && navigator.serviceWorker.controller) sw.postMessage('skipWaiting');
+        });
+      });
+    }).catch(()=>{});
+    let reloaded=false;
+    navigator.serviceWorker.addEventListener('controllerchange',()=>{
+      if(reloaded) return; reloaded=true; location.reload();
+    });
+  });
+}
 </script>
 </body>
 </html>

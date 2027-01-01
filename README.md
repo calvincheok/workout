@@ -35,6 +35,33 @@ with no personal data in it, your logs live only on your phone) or just skip Pag
 
 See `android/README-android.md`. It is a WebView wrapper, about five minutes of setup.
 
+## Training modes
+
+Settings → Training mode switches between two plans that share the same A / B / Core schedule.
+
+- **Bodyweight**: no equipment. 2 sets per exercise in weeks 1 and 2 (15 to 20 minutes), then 3 sets.
+- **Dumbbell**: the original plan with one 7.5 kg dumbbell.
+
+Switching never deletes history. You can restart the 12 weeks when you switch, or any time from the
+same card. The plans live in `WORKOUTS` and `WORKOUTS_BW`; `workout()` picks the active one.
+
+## Scheduling
+
+Two modes, switchable any time in Settings → Schedule.
+
+**Fixed days.** Assign each weekday a slot: Strength 1, Strength 2, Core + cardio, Walk, or Rest.
+Strength 1 and Strength 2 alternate A/B automatically each week, so the A→B→A, B→A→B fortnight
+pattern survives whatever days you pick. The editor sanity-checks the week and warns about
+under 2 or over 4 strength days, no rest day, or three strength days back to back.
+
+**Weekly quota.** No assigned weekdays at all. Set how many strength sessions, core sessions and
+walking days you want per week; the app tells you which session is next in the rotation and you
+train whenever suits you. The week is complete once the totals are met, and the Plan tab becomes
+a per-week quota history instead of a calendar grid.
+
+Defaults are the original Mon/Wed/Fri layout and a 3 / 1 / 1 quota. Both live in `S.schedule`
+and `S.quota`; `dayPlan()` and `nextDue()` are the two functions that read them.
+
 ## Language
 
 English and Chinese. Toggle it at the top of the first onboarding screen, or later in
